@@ -234,11 +234,6 @@ docker exec -it [container-name] /bin/bash
 docker exec [container-name] python [script.py]
 ```
 
-
-## Licença
-
-Este projeto é parte do trabalho acadêmico do componente RPIV.
-
 ## Contribuidores
 
 Equipe do projeto SADAE - Sistema de Água e Esgoto.
